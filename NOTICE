@@ -1,0 +1,24 @@
+Gladys Stan Nancy integration
+Copyright 2026 William Deren
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The timetable (GTFS) and the real-time trip updates (GTFS-RT) come from the
+open data of Stan (Service de transport de l'agglomération nancéienne), the
+bus network of the Métropole du Grand Nancy, run by Keolis Grand Nancy,
+published by Fluo Grand Est on
+https://transport.data.gouv.fr/datasets/fr-200052264-t0034-0000-1
+(timetable served by the open data platform of the Grand Est region,
+api.grandest2.cityway.fr, with its public key "OPENDATA"; trip updates through
+the proxy of transport.data.gouv.fr) under the Licence Ouverte / Open Licence
+2.0 (Etalab): https://www.etalab.gouv.fr/licence-ouverte-open-licence/.
+Source: Stan, Métropole du Grand Nancy, Fluo Grand Est. The widgets show the
+source (Stan) and the time of each reading. The files under test/fixtures are
+extracts of these data, kept under the same licence.
+
+The logo on cover.jpg and docs/assets/cover.svg is "Logo STAN 2013.svg"
+from the French Wikipedia (non-free, a registered trademark); the marks
+belong to Stan and the Métropole du Grand Nancy.
+
+This community integration is not affiliated with, endorsed or sponsored by
+Stan, Keolis Grand Nancy, the Métropole du Grand Nancy or Fluo Grand Est.
